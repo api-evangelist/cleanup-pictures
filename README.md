@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cleanup.pictures provides AI-powered photo cleanup, object and watermark removal via inpainting. The public API is hosted on the ClipDrop platform (now Jasper.ai) at https://clipdrop-api.co/cleanup/v1, billed at 1 credit per successful call.
+Cleanup.pictures offers an AI-driven image editing service that removes unwanted objects, people, text, watermarks, and defects from photos. Users can upload an image and optionally a mask, then the platform performs inpainting to produce a clean result. The service is accessible via a public REST API hosted on the ClipDrop (Jasper.ai) platform at https://clipdrop-api.co/cleanup/v1, where each successful call consumes one credit. It supports both free and freemium plans, providing developers with a simple endpoint for integrating high‑quality background removal and object erasure into applications such as e‑commerce, real‑estate listings, and creative workflows.
 
 **Areas:** Artificial Intelligence · Image Editing · Object Removal · Inpainting · Visual
 
@@ -85,7 +85,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cleanup Pictures Agentic Access](https://apis.io/agentic-access/cleanup-pictures/cleanup-pictures-agentic-access/)
+- [Cleanup.pictures Agentic Access](https://apis.io/agentic-access/cleanup-pictures/cleanup-pictures-agentic-access/)
 
 #### Collections (2)
 
@@ -94,30 +94,36 @@ Postman and Open Collection request collections.
 - [Cleanup.pictures API (ClipDrop)](https://apis.io/collections/cleanup-pictures/open-cleanup-pictures/)
 - [.pictures API (ClipDrop) Cleanup API](https://apis.io/collections/cleanup-pictures/open-cleanup-pictures-cleanup-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cleanup.pictures API Rules](https://apis.io/rules/cleanup-pictures/cleanup-pictures-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cleanup Pictures Authentication](https://apis.io/security/cleanup-pictures/cleanup-pictures-authentication/)
-- [Cleanup Pictures Domain Security](https://apis.io/security/cleanup-pictures/cleanup-pictures-domain-security/)
+- [Cleanup.pictures Authentication](https://apis.io/security/cleanup-pictures/cleanup-pictures-authentication/)
+- [Cleanup.pictures Domain Security](https://apis.io/security/cleanup-pictures/cleanup-pictures-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cleanup Pictures Plans Pricing](https://apis.io/plans/cleanup-pictures/cleanup-pictures-plans-pricing/)
+- [Cleanup.pictures Plans Pricing](https://apis.io/plans/cleanup-pictures/cleanup-pictures-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cleanup Pictures Rate Limits](https://apis.io/rate-limits/cleanup-pictures/cleanup-pictures-rate-limits/)
+- [Cleanup.pictures Rate Limits](https://apis.io/rate-limits/cleanup-pictures/cleanup-pictures-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cleanup Pictures Finops](https://apis.io/finops/cleanup-pictures/cleanup-pictures-finops/)
+- [Cleanup.pictures Finops](https://apis.io/finops/cleanup-pictures/cleanup-pictures-finops/)
 
 ## Where to find this API
 
@@ -126,22 +132,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://cleanup.pictures/)
 - [Documentation](https://clipdrop.co/apis/docs/cleanup)
 - [Blog](https://cleanup.pictures/blog/)
+- [Terms of service](https://cleanup.pictures/terms)
+- [Privacy policy](https://cleanup.pictures/privacy)
 - [GitHub](https://github.com/initml)
 
 ## API Evangelist rating
 
-**Kin Score 31.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 51.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 58.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 17.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -164,8 +172,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cleanup-pictures/](https://apis.io/providers/cleanup-pictures/).
 
